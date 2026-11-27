@@ -1,0 +1,27 @@
+name: Sprawdzanie
+version: '1.0'
+main: pl.sprawdzanie.SprawdzaniePlugin
+api-version: '1.18'
+description: Sprawdzanie graczy
+
+commands:
+  sprawdz:
+    description: Sprawdzanie gracza
+    usage: "/sprawdz <gracz> lub /sprawdz <cheaty|czysty|brakwspolpracy> <gracz>"
+    permission: sprawdzanie.sprawdz
+  ustawmiejscesprawdzania:
+    description: Ustawia miejsce sprawdzania
+    permission: sprawdzanie.ustaw
+  ustawczasbana:
+    description: Ustawia czas bana
+    usage: "/ustawczasbana <cheaty|brakwspolpracy|przyznanie> <czas|perm>"
+    permission: sprawdzanie.ustaw
+  ustawmiejsceczystego:
+    description: Ustawia miejsce dla czystych graczy
+    permission: sprawdzanie.ustaw
+
+permissions:
+  sprawdzanie.sprawdz:
+    default: op
+  sprawdzanie.ustaw:
+    default: op

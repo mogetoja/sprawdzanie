@@ -1,0 +1,50 @@
+# Komendy Twojego pluginu na bany. Wykonuje je KONSOLA, bez "/" na poczatku.
+# {gracz} = nick sprawdzanego, {admin} = kto wydal werdykt.
+# Mozna dac kilka komend, kazda w nowej linii z "-".
+komendy:
+  cheaty:
+    - "ban {gracz} Cheaty"
+  brakwspolpracy:
+    - "ban {gracz} Brak wspolpracy"
+  przyznanie:
+    - "ban {gracz} Przyznanie sie do cheatow"
+
+# Komendy na bany CZASOWE - uzywane, gdy ustawisz czas przez /ustawczasbana.
+# {czas} = ustawiony czas, np. 30d. Komenda musi go zawierac.
+# Przy czasie "perm" uzywane sa komendy z sekcji "komendy" powyzej.
+komendy-czasowe:
+  cheaty:
+    - "tempban {gracz} {czas} Cheaty"
+  brakwspolpracy:
+    - "tempban {gracz} {czas} Brak wspolpracy"
+  przyznanie:
+    - "tempban {gracz} {czas} Przyznanie sie do cheatow"
+
+# true = po napisaniu "przyznaje sie" na chacie gracz od razu dostaje bana
+ban-po-przyznaniu: true
+
+# true = wyjscie z serwera podczas sprawdzania daje automatycznie bana za brak wspolpracy
+# false = sprawdzanie trwa dalej, admin sam decyduje
+ban-za-wyjscie: false
+
+# Webhook Discord - wklej link miedzy cudzyslowy. Puste = wylaczony.
+webhook-url: ""
+
+# Co ile sekund przypominac sprawdzanemu wiadomosc na chacie (0 = tylko raz)
+przypomnienie-co-sekund: 20
+
+ekran:
+  tytul: "&c&lJESTEŚ SPRAWDZANY!"
+  podtytul: "&fSłuchaj poleceń administratora"
+  chat:
+    - "&c&lJesteś sprawdzany!"
+    - "&fSłuchaj poleceń administratora."
+    - "&fJeśli się przyznajesz, napisz na chacie &e\"przyznaje sie\""
+
+# W "zbanowany" mozna tez dodac {czas}.
+# Ogloszenia dla calego serwera. Linie oddzielajace maja ten sam kolor.
+ogloszenia:
+  linia: "================================"
+  sprawdzany: "{gracz} jest sprawdzany przez {admin}"
+  czysty: "{gracz} jest czysty"
+  zbanowany: "{gracz} został zbanowany za {powod}"
